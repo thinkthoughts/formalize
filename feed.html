@@ -7,7 +7,7 @@
         <link rel="stylesheet" href="/styles/site.css" />
         <link rel="stylesheet" href="/styles/feed.css" />
         <script src="/feed-theme.js"></script>
-    </head>
+    <link rel="alternate" type="application/rss+xml" title="Formalize specifications" href="/feed.xml"></head>
     <body>      
         <a class="skip" href="#main">Skip to content</a>
         <header class="header">
@@ -27,90 +27,31 @@
                         >Search
                         <input id="feed-search" type="search" placeholder="Title, subject or specification" /></label
                     ><label>&nbsp;Subject
-                        <select id="feed-category">
-                            <option value="">All subjects</option>
-                            <option>AI architecture</option>
-                            <option>Complexity theory</option>
-                            <option>Cryptography</option>
-                            <option>Geometry</option>
-                            <option>Mathematical physics</option>
-                            <option>Number theory</option>
-                            <option>Quantum error correction</option>
-                            <option>Scientific software</option>
-                        </select></label
+                        <select id="feed-category"><option value="">All subjects</option><option>AI architecture</option><option>Complexity theory</option><option>Cryptography</option><option>Distributed computing</option><option>Formal verification</option><option>Geometry</option><option>Mathematical physics</option><option>Number theory</option><option>Numerical mathematics</option><option>Quantum computing</option><option>Quantum error correction</option><option>Scientific software</option><option>Verification engineering</option></select></label
                     >
                     <p class="small" id="feed-count" aria-live="polite"></p>
                 </div>
-                <div class="grid" id="feed-grid">
-                    <article class="card feed-card" data-category="Quantum error correction">
-                        <span class="tag">Quantum error correction · QECLean</span>
-                        <h3><a href="/specifications/QECLean/">Bravyi360 · Logical distance</a></h3>
-                        <p>Independent binary-algebra checks on the 90-qubit base complex.</p>
-                        <p class="small feed-status">R / V · scoped results</p>
-                        <a href="/specifications/QECLean/">Read specification →</a>
-                    </article>
-                    <article class="card feed-card" data-category="Number theory">
-                        <span class="tag">Number theory · RLT-RH-001</span>
-                        <h3><a href="/specifications/RLT-RH-001/">Original and simplified Lean RH proofs</a></h3>
-                        <p>A specification for statement preservation and proof correspondence across revisions.</p>
-                        <p class="small feed-status">Preliminary specification</p>
-                        <a href="/specifications/RLT-RH-001/">Read specification →</a>
-                    </article>
-                    <article class="card feed-card" data-category="Mathematical physics">
-                        <span class="tag">Mathematical physics · RLT-QG-001</span>
-                        <h3><a href="/specifications/RLT-QG-001/">Absolute convergence of transition amplitudes</a></h3>
-                        <p>Hilbert-space composition and convergence in a null-cone quantization proposal.</p>
-                        <p class="small feed-status">Written derivation · formalization pending</p>
-                        <a href="/specifications/RLT-QG-001/">Read specification →</a>
-                    </article>
-                    <article class="card feed-card" data-category="Geometry">
-                        <span class="tag">Geometry · RLT-GEO-001</span>
-                        <h3><a href="/specifications/RLT-GEO-001/">Surface intersections and singularities</a></h3>
-                        <p>Independent symbolic investigation of an orthogonal-circle ruled surface.</p>
-                        <p class="small feed-status">Symbolic reproduction · formalization pending</p>
-                        <a href="/specifications/RLT-GEO-001/">Read specification →</a>
-                    </article>
-                    <article class="card feed-card" data-category="Number theory">
-                        <span class="tag">Number theory · RH</span>
-                        <h3><a href="/specifications/RH/">Riemann Hypothesis · Statement and proof</a></h3>
-                        <p>Separate external proof acceptance, exact statements and correspondence.</p>
-                        <p class="small feed-status">External verification reported</p>
-                        <a href="/specifications/RH/">Read specification →</a>
-                    </article>
-                    <article class="card feed-card" data-category="Complexity theory">
-                        <span class="tag">Complexity theory · 378</span>
-                        <h3><a href="/specifications/378/">Math 378 · Positive-rate ETH</a></h3>
-                        <p>A Lean bridge between bounded-width SAT and a formal positive-rate ETH predicate.</p>
-                        <p class="small feed-status">Kernel checked · Lean (reported)</p>
-                        <a href="/specifications/378/">Read specification →</a>
-                    </article>
-                    <article class="card feed-card" data-category="AI architecture">
-                        <span class="tag">AI architecture · automlr</span>
-                        <h3><a href="/specifications/automlr/">Attention-head expressivity</a></h3>
-                        <p>Formal extensions of the symmetric Boolean function head-complexity characterization.</p>
-                        <p class="small feed-status">Kernel checked · scoped extensions (reported)</p>
-                        <a href="/specifications/automlr/">Read specification →</a>
-                    </article>
-                    <article class="card feed-card" data-category="Cryptography">
-                        <span class="tag">Cryptography · intelligenceregulation</span>
-                        <h3>
-                            <a href="/specifications/intelligenceregulation/"
-                                >IntelligenceRegulation · Private inference</a
-                            >
-                        </h3>
-                        <p>Independent verification of conditional proof terms and implementation evidence.</p>
-                        <p class="small feed-status">Independent kernel replay · reported</p>
-                        <a href="/specifications/intelligenceregulation/">Read specification →</a>
-                    </article>
-                    <article class="card feed-card" data-category="Scientific software">
-                        <span class="tag">Scientific software · cworthy</span>
-                        <h3><a href="/specifications/cworthy/">[C]Worthy · Ocean carbon removal</a></h3>
-                        <p>Source-linked verification across UCLA-ROMS, ROMS-Tools and C-Star.</p>
-                        <p class="small feed-status">Independent engineering research</p>
-                        <a href="/specifications/cworthy/">Read specification →</a>
-                    </article>
-                </div>
-                <p id="feed-empty" hidden>No matching specifications.</p>
+                <div class="grid" id="feed-grid"><article class="card feed-card" data-category="Numerical mathematics"><span class="tag">Numerical mathematics · RLT-FP-001</span><h3><a href="/specifications/RLT-FP-001/">FloatSpec — Exact subtraction and operand accuracy</a></h3><p>Independent FloatSpec reproduction, bounded Flocq correspondence and kernel-checked subtraction-error composition; exact subtraction can retain 25% or 100% relative error from rounded operands.</p><p class="small feed-status">December 6, 2026: 001C accepted within registered mathematical scope after operator-reported independent VPS replay; 31 axiom audits and four byte-identical evidence records. 001D contribution preparation pending.</p><a href="/specifications/RLT-FP-001/">Read specification →</a></article>
+<article class="card feed-card" data-category="Formal verification"><span class="tag">Formal verification · RLT-LEAN-001</span><h3><a href="/specifications/RLT-LEAN-001/">How Lean checks mathematical proofs</a></h3><p>Lean proof checking explained through theorem types, elaboration, proof terms and kernel validity; historical context includes Lean FRO, Mathlib and the 2022 Liquid Tensor Experiment. RLT adds statement fidelity, reproducibility and empirical correspondence.</p><p class="small feed-status">December 5, 2026: source-based explainer and reading-point specification published; no new Lean theorem or independent replay claimed.</p><a href="/specifications/RLT-LEAN-001/">Read specification →</a></article>
+<article class="card feed-card" data-category="Numerical mathematics"><span class="tag">Numerical mathematics · RLT-ROMS-003</span><h3><a href="/specifications/RLT-ROMS-003/">SM09 mathematical specification</a></h3><p>All six SM09 real-analysis obligations proved in Lean 4.19.0. Operator replay PASS: fourteen axiom inspections, nine dependency identities and eight evidence checksums. Independent reproduction pending; UR-2 exact scientific benchmark remains FAIL.</p><p class="small feed-status">6/6 Lean proofs; operator replay PASS, 14/14 axiom inspections, 9/9 dependency identities, 8/8 evidence checksums. Independent reproduction pending.</p><a href="/specifications/RLT-ROMS-003/">Read specification →</a></article>
+<article class="card feed-card" data-category="Scientific software"><span class="tag">Scientific software · RLT-ROMS-004</span><h3><a href="/specifications/RLT-ROMS-004/">Mathematical-to-implementation correspondence</a></h3><p>Operator-reported 004h-2 PASS: four complete generated Fortran units reproduced, six Lean claims replayed, 3,535 boundary differences recomputed, and 15/15 semantic adversarial expectations satisfied. Exact scientific benchmark FAIL; independent review pending.</p><p class="small feed-status">004i consolidated operator-reported evidence; 004h-2 PASS (15/15); checksums PASS; independent reproduction and authenticated provenance open; exact scientific benchmark FAIL.</p><a href="/specifications/RLT-ROMS-004/">Read specification →</a></article>
+<article class="card feed-card" data-category="Scientific software"><span class="tag">Scientific software · RLT-SCB-001</span><h3><a href="/specifications/RLT-SCB-001/">Scientific Correctness Benchmark assessment</a></h3><p>Independent Fisher–KPP benchmark assessment; four verification gaps identified.</p><p class="small feed-status">Assessment published to fork; mathematical proof targets open.</p><a href="/specifications/RLT-SCB-001/">Read specification →</a></article>
+<article class="card feed-card" data-category="Scientific software"><span class="tag">Scientific software · RLT-SCB-002</span><h3><a href="/specifications/RLT-SCB-002/">Offline benchmark scoring correction</a></h3><p>Three-file candidate restores schema-valid stub outputs and scoring.</p><p class="small feed-status">Operator-reported VPS 60/60; same-environment byte identity PASS; cross-environment identity FAIL; upstream submission pending.</p><a href="/specifications/RLT-SCB-002/">Read specification →</a></article>
+<article class="card feed-card" data-category="Verification engineering"><span class="tag">Verification engineering · RLT-MUT-001</span><h3><a href="/specifications/RLT-MUT-001/">Mutation-Guided Verification Test Development</a></h3><p>Fixed 56-guard population: 24, 66 and 77 component tests detected 6, 46 and 56 mutations respectively. Three original records and 168 classifications passed the operator-run comparative checker.</p><p class="small feed-status">Operator-reported VPS execution and comparative record verification passed; independent reproduction pending; DIY release HOLD.</p><a href="/specifications/RLT-MUT-001/">Read specification →</a></article>
+<article class="card feed-card" data-category="Complexity theory"><span class="tag">Complexity theory · RLT-PBQP-001</span><h3><a href="/specifications/RLT-PBQP-001/">P versus BQP — claim and cryptography audit</a></h3><p>Independent reading-point assessment distinguishing unverified P=BQP rumors, conditional classical polynomial-time consequences for Shor-type tasks, and December 2026 NSA/NIST PQC transition statements.</p><p class="small feed-status">December 5, 2026 initial source assessment: NSA and NIST guidance verified, no P=BQP proof artifact independently identified or checked.</p><a href="/specifications/RLT-PBQP-001/">Read specification →</a></article>
+<article class="card feed-card" data-category="Quantum computing"><span class="tag">Quantum computing · RLT-QNOISE-001</span><h3><a href="/specifications/RLT-QNOISE-001/">Device-wide quantum noise model learning</a></h3><p>Independent assessment of Sakai–Yamashiro multi-circuit noise modeling: 7–16× lower mean TV in specified 10-qubit QVM comparisons, Fisher-identifiability results and scoped 16-qubit limitations. Formal and numerical reproduction pending.</p><p class="small feed-status">December 5, 2026 initial source-based assessment. No Lean/RLT proof, independent QVM replay, or physical hardware validation claimed.</p><a href="/specifications/RLT-QNOISE-001/">Read specification →</a></article>
+<article class="card feed-card" data-category="Quantum computing"><span class="tag">Quantum computing · RLT-QUBIT-001</span><h3><a href="/specifications/RLT-QUBIT-001/">Superconducting qubits up to 2 K</a></h3><p>Independent initial reading-point assessment of Nb/Al multilayer transmon measurements: coherence tracked to 400 mK; a deteriorated dispersive microwave response identifiable up to 2 K. Model, proof and measurement scopes remain distinct.</p><p class="small feed-status">Initial assessment December 5, 2026; full-paper audit, kernel proofs, independent numerical replay and physical validation pending.</p><a href="/specifications/RLT-QUBIT-001/">Read specification →</a></article>
+<article class="card feed-card" data-category="Distributed computing"><span class="tag">Distributed computing · DSC</span><h3><a href="/specifications/DSC/">Distributed Scientific Computing</a></h3><p>Independent CureCoin pilot for mathematical and engineering refinements with verifiable sustainability objectives.</p><p class="small feed-status">DSC-002 reports Lean V1–V5 model proofs and 6,000 agreeing linked-source/Lean/Python staking-rate cases; six review findings open, independent replay and acceptance pending.</p><a href="/specifications/DSC/">Read specification →</a></article>
+<article class="card feed-card" data-category="Distributed computing"><span class="tag">Distributed computing · RLT-FED-001</span><h3><a href="/specifications/RLT-FED-001/">Federated Verifiable Utility</a></h3><p>Five proposed principles: borrow computation, federate intelligence, preserve attribution, independently qualify evidence, and accumulate reusable utility. Specification and test obligations proposed; implementation pending.</p><p class="small feed-status">Initial research concept December 5, 2026. No operating federation, formal certificate or cross-party benchmark claimed.</p><a href="/specifications/RLT-FED-001/">Read specification →</a></article>
+<article class="card feed-card" data-category="Quantum error correction"><span class="tag">Quantum error correction · QECLean</span><h3><a href="/specifications/QECLean/">Bravyi360 · Logical distance</a></h3><p>Independent binary-algebra checks on the 90-qubit base complex.</p><p class="small feed-status">R / V · scoped results</p><a href="/specifications/QECLean/">Read specification →</a></article>
+<article class="card feed-card" data-category="Number theory"><span class="tag">Number theory · RLT-RH-001</span><h3><a href="/specifications/RLT-RH-001/">Original and simplified Lean RH proofs</a></h3><p>A specification for statement preservation and proof correspondence across revisions.</p><p class="small feed-status">Preliminary specification</p><a href="/specifications/RLT-RH-001/">Read specification →</a></article>
+<article class="card feed-card" data-category="Mathematical physics"><span class="tag">Mathematical physics · RLT-QG-001</span><h3><a href="/specifications/RLT-QG-001/">Absolute convergence of transition amplitudes</a></h3><p>Hilbert-space composition and convergence in a null-cone quantization proposal.</p><p class="small feed-status">Written derivation · formalization pending</p><a href="/specifications/RLT-QG-001/">Read specification →</a></article>
+<article class="card feed-card" data-category="Geometry"><span class="tag">Geometry · RLT-GEO-001</span><h3><a href="/specifications/RLT-GEO-001/">Surface intersections and singularities</a></h3><p>Independent symbolic investigation of an orthogonal-circle ruled surface.</p><p class="small feed-status">Symbolic reproduction · formalization pending</p><a href="/specifications/RLT-GEO-001/">Read specification →</a></article>
+<article class="card feed-card" data-category="Number theory"><span class="tag">Number theory · RH</span><h3><a href="/specifications/RH/">Riemann Hypothesis · Statement and proof</a></h3><p>Separate external proof acceptance, exact statements and correspondence.</p><p class="small feed-status">External verification reported</p><a href="/specifications/RH/">Read specification →</a></article>
+<article class="card feed-card" data-category="Complexity theory"><span class="tag">Complexity theory · 378</span><h3><a href="/specifications/378/">Math 378 · Positive-rate ETH</a></h3><p>A Lean bridge between bounded-width SAT and a formal positive-rate ETH predicate.</p><p class="small feed-status">Kernel checked · Lean (reported)</p><a href="/specifications/378/">Read specification →</a></article>
+<article class="card feed-card" data-category="AI architecture"><span class="tag">AI architecture · automlr</span><h3><a href="/specifications/automlr/">Attention-head expressivity</a></h3><p>Formal extensions of the symmetric Boolean function head-complexity characterization.</p><p class="small feed-status">Kernel checked · scoped extensions (reported)</p><a href="/specifications/automlr/">Read specification →</a></article>
+<article class="card feed-card" data-category="Cryptography"><span class="tag">Cryptography · intelligenceregulation</span><h3><a href="/specifications/intelligenceregulation/">IntelligenceRegulation · Private inference</a></h3><p>Independent verification of conditional proof terms and implementation evidence.</p><p class="small feed-status">Independent kernel replay · reported</p><a href="/specifications/intelligenceregulation/">Read specification →</a></article>
+<article class="card feed-card" data-category="Scientific software"><span class="tag">Scientific software · cworthy</span><h3><a href="/specifications/cworthy/">[C]Worthy · Ocean carbon removal</a></h3><p>Source-linked verification across UCLA-ROMS, ROMS-Tools and C-Star.</p><p class="small feed-status">December 4, 2026: fourteen upstream PRs submitted. Four ROMS-Tools PRs under substantive maintainer review: #742 revised for Vstretching 4/5 after #753 (844ff9b5; independent VPS numerical criteria and focused tests PASS); #744 revised on upstream main (f38b1aa7; 164 passed, 44 skipped, all 11 pre-commit hooks PASS); #749 and #751 contributor replies recorded, maintainer edits enabled as reported, proposed commits and independent replay pending. All four open and unmerged. Other submission and dependency details remain in the contribution register. RLT-OM-001/002, HVF-005 and CSTAR-003 evidence received; independent replay and specification/dependency gates pending. No physical validation or upstream acceptance inferred.</p><a href="/specifications/cworthy/">Read specification →</a></article></div><p id="feed-empty" hidden>No matching specifications.</p>
             </section> 
             <section class="hero feed-hero">
                 <span class="eyebrow">Mathematics · computation · science</span>

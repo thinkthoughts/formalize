@@ -1,5 +1,174 @@
 [
   {
+    "id": "RLT-FP-001",
+    "category": "Numerical mathematics",
+    "title": "FloatSpec — Exact subtraction and operand accuracy",
+    "source": "https://rlt-fro.now/RLT-FP-001/",
+    "summary": "Independent FloatSpec reproduction, bounded Flocq correspondence and kernel-checked subtraction-error composition; exact subtraction can retain 25% or 100% relative error from rounded operands.",
+    "status": "December 6, 2026: 001C accepted within registered mathematical scope after operator-reported independent VPS replay; 31 axiom audits and four byte-identical evidence records. 001D contribution preparation pending.",
+    "detail": "For rounded operands satisfying Sterbenz and the registered common-format hypotheses, rounding their difference introduces zero further error. Relative operand-error bounds imply the stated absolute error bound. The relative-error upper bound scales by the subtraction condition number.",
+    "scope": "Lean real-number model only; shared format, registered hypotheses; no hardware, overflow or physical validation. 001D upstream contribution pending.",
+    "math": "|(\\hat{x}-\\hat{y})-(x-y)|\\le u(|x|+|y|)",
+    "links": [
+      {
+        "label": "Pinned research module and evidence",
+        "url": "https://github.com/thinkthoughts/FloatSpec/tree/1511f2b5ef3e5354533ca2691c55802df9e70433/research/rlt-fp-001c"
+      },
+      {
+        "label": "FloatSpec upstream",
+        "url": "https://github.com/Beneficial-AI-Foundation/FloatSpec"
+      },
+      {
+        "label": "Flocq reference",
+        "url": "https://gitlab.inria.fr/flocq/flocq/-/tree/7aab8f55bceec0cfafc3b3bc0e77e0dbb5a70c5f"
+      }
+    ],
+    "page": "specifications/RLT-FP-001/"
+  },
+  {
+    "id": "RLT-LEAN-001",
+    "category": "Formal verification",
+    "title": "How Lean checks mathematical proofs",
+    "source": "https://rlt-fro.now/RLT-LEAN-001/",
+    "summary": "Lean proof checking explained through theorem types, elaboration, proof terms and kernel validity; historical context includes Lean FRO, Mathlib and the 2022 Liquid Tensor Experiment. RLT adds statement fidelity, reproducibility and empirical correspondence.",
+    "status": "December 5, 2026: source-based explainer and reading-point specification published; no new Lean theorem or independent replay claimed.",
+    "detail": "Lean proof checking explained through theorem types, elaboration, proof terms and kernel validity; historical context includes Lean FRO, Mathlib and the 2022 Liquid Tensor Experiment. RLT adds statement fidelity, reproducibility and empirical correspondence.",
+    "scope": "Source-based explainer; no new proof or replay.",
+    "math": null,
+    "links": [],
+    "page": "specifications/RLT-LEAN-001/"
+  },
+  {
+    "id": "RLT-ROMS-003",
+    "category": "Numerical mathematics",
+    "title": "SM09 mathematical specification",
+    "source": "https://rlt-fro.now/RLT-ROMS-003/",
+    "summary": "All six SM09 real-analysis obligations proved in Lean 4.19.0. Operator replay PASS: fourteen axiom inspections, nine dependency identities and eight evidence checksums. Independent reproduction pending; UR-2 exact scientific benchmark remains FAIL.",
+    "status": "6/6 Lean proofs; operator replay PASS, 14/14 axiom inspections, 9/9 dependency identities, 8/8 evidence checksums. Independent reproduction pending.",
+    "detail": "All six SM09 real-analysis obligations proved in Lean 4.19.0. Operator replay PASS: fourteen axiom inspections, nine dependency identities and eight evidence checksums. Independent reproduction pending; UR-2 exact scientific benchmark remains FAIL.",
+    "scope": "Six mathematical proofs; exact scientific benchmark remains FAIL.",
+    "math": null,
+    "links": [],
+    "page": "specifications/RLT-ROMS-003/"
+  },
+  {
+    "id": "RLT-ROMS-004",
+    "category": "Scientific software",
+    "title": "Mathematical-to-implementation correspondence",
+    "source": "https://rlt-fro.now/RLT-ROMS-004/",
+    "summary": "Operator-reported 004h-2 PASS: four complete generated Fortran units reproduced, six Lean claims replayed, 3,535 boundary differences recomputed, and 15/15 semantic adversarial expectations satisfied. Exact scientific benchmark FAIL; independent review pending.",
+    "status": "004i consolidated operator-reported evidence; 004h-2 PASS (15/15); checksums PASS; independent reproduction and authenticated provenance open; exact scientific benchmark FAIL.",
+    "detail": "Operator-reported 004h-2 PASS: four complete generated Fortran units reproduced, six Lean claims replayed, 3,535 boundary differences recomputed, and 15/15 semantic adversarial expectations satisfied. Exact scientific benchmark FAIL; independent review pending.",
+    "scope": "Qualified operator-reported correspondence; exact scientific benchmark FAIL.",
+    "math": null,
+    "links": [],
+    "page": "specifications/RLT-ROMS-004/"
+  },
+  {
+    "id": "RLT-SCB-001",
+    "category": "Scientific software",
+    "title": "Scientific Correctness Benchmark assessment",
+    "source": "https://rlt-fro.now/RLT-SCB-001/",
+    "summary": "Independent Fisher–KPP benchmark assessment; four verification gaps identified.",
+    "status": "Assessment published to fork; mathematical proof targets open.",
+    "detail": "Independent Fisher–KPP benchmark assessment; four verification gaps identified.",
+    "scope": "Assessment only; mathematical proof targets open.",
+    "math": null,
+    "links": [],
+    "page": "specifications/RLT-SCB-001/"
+  },
+  {
+    "id": "RLT-SCB-002",
+    "category": "Scientific software",
+    "title": "Offline benchmark scoring correction",
+    "source": "https://rlt-fro.now/RLT-SCB-002/",
+    "summary": "Three-file candidate restores schema-valid stub outputs and scoring.",
+    "status": "Operator-reported VPS 60/60; same-environment byte identity PASS; cross-environment identity FAIL; upstream submission pending.",
+    "detail": "Three-file candidate restores schema-valid stub outputs and scoring.",
+    "scope": "Stub pipeline checks only; cross-environment byte identity FAIL.",
+    "math": null,
+    "links": [],
+    "page": "specifications/RLT-SCB-002/"
+  },
+  {
+    "id": "RLT-MUT-001",
+    "category": "Verification engineering",
+    "title": "Mutation-Guided Verification Test Development",
+    "source": "https://rlt-fro.now/RLT-MUT-001/",
+    "summary": "Fixed 56-guard population: 24, 66 and 77 component tests detected 6, 46 and 56 mutations respectively. Three original records and 168 classifications passed the operator-run comparative checker.",
+    "status": "Operator-reported VPS execution and comparative record verification passed; independent reproduction pending; DIY release HOLD.",
+    "detail": "Fixed 56-guard population: 24, 66 and 77 component tests detected 6, 46 and 56 mutations respectively. Three original records and 168 classifications passed the operator-run comparative checker.",
+    "scope": "Fixed guard population only; independent reproduction pending.",
+    "math": null,
+    "links": [],
+    "page": "specifications/RLT-MUT-001/"
+  },
+  {
+    "id": "RLT-PBQP-001",
+    "category": "Complexity theory",
+    "title": "P versus BQP — claim and cryptography audit",
+    "source": "https://rlt-fro.now/RLT-PBQP-001/",
+    "summary": "Independent reading-point assessment distinguishing unverified P=BQP rumors, conditional classical polynomial-time consequences for Shor-type tasks, and December 2026 NSA/NIST PQC transition statements.",
+    "status": "December 5, 2026 initial source assessment: NSA and NIST guidance verified, no P=BQP proof artifact independently identified or checked.",
+    "detail": "Independent reading-point assessment distinguishing unverified P=BQP rumors, conditional classical polynomial-time consequences for Shor-type tasks, and December 2026 NSA/NIST PQC transition statements.",
+    "scope": "No independently identified or checked P=BQP proof.",
+    "math": null,
+    "links": [],
+    "page": "specifications/RLT-PBQP-001/"
+  },
+  {
+    "id": "RLT-QNOISE-001",
+    "category": "Quantum computing",
+    "title": "Device-wide quantum noise model learning",
+    "source": "https://rlt-fro.now/RLT-QNOISE-001/",
+    "summary": "Independent assessment of Sakai–Yamashiro multi-circuit noise modeling: 7–16× lower mean TV in specified 10-qubit QVM comparisons, Fisher-identifiability results and scoped 16-qubit limitations. Formal and numerical reproduction pending.",
+    "status": "December 5, 2026 initial source-based assessment. No Lean/RLT proof, independent QVM replay, or physical hardware validation claimed.",
+    "detail": "Independent assessment of Sakai–Yamashiro multi-circuit noise modeling: 7–16× lower mean TV in specified 10-qubit QVM comparisons, Fisher-identifiability results and scoped 16-qubit limitations. Formal and numerical reproduction pending.",
+    "scope": "No independent QVM replay or hardware validation.",
+    "math": null,
+    "links": [],
+    "page": "specifications/RLT-QNOISE-001/"
+  },
+  {
+    "id": "RLT-QUBIT-001",
+    "category": "Quantum computing",
+    "title": "Superconducting qubits up to 2 K",
+    "source": "https://rlt-fro.now/RLT-QUBIT-001/",
+    "summary": "Independent initial reading-point assessment of Nb/Al multilayer transmon measurements: coherence tracked to 400 mK; a deteriorated dispersive microwave response identifiable up to 2 K. Model, proof and measurement scopes remain distinct.",
+    "status": "Initial assessment December 5, 2026; full-paper audit, kernel proofs, independent numerical replay and physical validation pending.",
+    "detail": "Independent initial reading-point assessment of Nb/Al multilayer transmon measurements: coherence tracked to 400 mK; a deteriorated dispersive microwave response identifiable up to 2 K. Model, proof and measurement scopes remain distinct.",
+    "scope": "Initial source assessment; independent physical validation pending.",
+    "math": null,
+    "links": [],
+    "page": "specifications/RLT-QUBIT-001/"
+  },
+  {
+    "id": "DSC",
+    "category": "Distributed computing",
+    "title": "Distributed Scientific Computing",
+    "source": "https://rlt-fro.now/DSC/",
+    "summary": "Independent CureCoin pilot for mathematical and engineering refinements with verifiable sustainability objectives.",
+    "status": "DSC-002 reports Lean V1–V5 model proofs and 6,000 agreeing linked-source/Lean/Python staking-rate cases; six review findings open, independent replay and acceptance pending.",
+    "detail": "Independent CureCoin pilot for mathematical and engineering refinements with verifiable sustainability objectives.",
+    "scope": "Independent replay and acceptance pending.",
+    "math": null,
+    "links": [],
+    "page": "specifications/DSC/"
+  },
+  {
+    "id": "RLT-FED-001",
+    "category": "Distributed computing",
+    "title": "Federated Verifiable Utility",
+    "source": "https://rlt-fro.now/RLT-FED-001/",
+    "summary": "Five proposed principles: borrow computation, federate intelligence, preserve attribution, independently qualify evidence, and accumulate reusable utility. Specification and test obligations proposed; implementation pending.",
+    "status": "Initial research concept December 5, 2026. No operating federation, formal certificate or cross-party benchmark claimed.",
+    "detail": "Five proposed principles: borrow computation, federate intelligence, preserve attribution, independently qualify evidence, and accumulate reusable utility. Specification and test obligations proposed; implementation pending.",
+    "scope": "Proposed principles; implementation pending.",
+    "math": null,
+    "links": [],
+    "page": "specifications/RLT-FED-001/"
+  },
+  {
     "id": "QECLean",
     "category": "Quantum error correction",
     "title": "Bravyi360 · Logical distance",
@@ -149,11 +318,16 @@
     "title": "[C]Worthy · Ocean carbon removal",
     "source": "https://carbondioxide.now/cworthy/",
     "summary": "Source-linked verification across UCLA-ROMS, ROMS-Tools and C-Star.",
-    "status": "Independent engineering research",
-    "detail": "The research record describes numerical and workflow corrections, scientific findings and reproducible evidence prepared for upstream review.",
+    "status": "December 4, 2026: fourteen upstream PRs submitted. Four ROMS-Tools PRs under substantive maintainer review: #742 revised for Vstretching 4/5 after #753 (844ff9b5; independent VPS numerical criteria and focused tests PASS); #744 revised on upstream main (f38b1aa7; 164 passed, 44 skipped, all 11 pre-commit hooks PASS); #749 and #751 contributor replies recorded, maintainer edits enabled as reported, proposed commits and independent replay pending. All four open and unmerged. Other submission and dependency details remain in the contribution register. RLT-OM-001/002, HVF-005 and CSTAR-003 evidence received; independent replay and specification/dependency gates pending. No physical validation or upstream acceptance inferred.",
+    "detail": "Independent research and open-source contributions across C-Star, ROMS-Tools, UCLA-ROMS and the newly published ROMS-MARBL-GPU beta, separating mathematical proofs, reproducible software tests and physical evidence.",
     "scope": "Prepared contributions are not necessarily accepted upstream. Model and software checks do not establish observed physical carbon removal.",
     "math": null,
-    "links": [],
+    "links": [
+      {
+        "label": "Contribution register",
+        "url": "https://rlt-fro.now/cross-fro/cworthy/"
+      }
+    ],
     "page": "specifications/cworthy/"
   }
 ]
